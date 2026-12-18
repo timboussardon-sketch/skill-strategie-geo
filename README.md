@@ -10,10 +10,13 @@ Créé par Timothée Boussardon, consultant SEO et GEO : [organikk.co](https://o
 
 ```bash
 git clone https://github.com/timboussardon-sketch/skill-strategie-geo.git
-cp -R skill-strategie-geo/strategie-geo ~/.claude/skills/
+mkdir -p ~/.claude/skills
+cp -R skill-strategie-geo/strategie-geo skill-strategie-geo/geo-citations ~/.claude/skills/
 ```
 
 Puis, dans Claude Code : « stratégie GEO pour [site] ».
+
+Pour mesurer les citations, demander « prépare un relevé GEO pour [site] ». Le [skill geo-citations](geo-citations/SKILL.md) comprend le plan hors ligne, la collecte avec les clés personnelles de l’utilisateur et la lecture des résultats. Node.js 22 ou supérieur est requis pour ce module.
 
 ## Contenu
 

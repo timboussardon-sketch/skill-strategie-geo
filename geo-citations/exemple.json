@@ -1,0 +1,7 @@
+{
+  "targets": ["example.org"],
+  "nameVariants": ["Marque Exemple"],
+  "questions": ["Quel logiciel de planning convient à un atelier de quatre personnes ?"],
+  "models": {"openai": "gpt-4.1"},
+  "runs": 30
+}

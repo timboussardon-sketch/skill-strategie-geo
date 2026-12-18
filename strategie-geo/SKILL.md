@@ -216,6 +216,8 @@ Un groupe de visibilité est un périmètre de suivi, pas obligatoirement une pa
 
 ### Observer les réponses IA
 
+Utiliser le [skill geo-citations](../geo-citations/SKILL.md) livré avec cette stratégie pour préparer le plan, collecter avec les clés personnelles du demandeur après accord sur la dépense ou relire un relevé existant hors ligne. Garder les questions verbatim et distinguer les surfaces API des interfaces grand public.
+
 Utilise le panel de questions pour suivre :
 
 - ChatGPT.
